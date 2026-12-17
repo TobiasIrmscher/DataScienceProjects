@@ -10,10 +10,10 @@ There is much more to come, so stay tuned! :-)
 
 I am always looking for exciting projects and opportunities to explore the world of:
 
-- Data Analysis and Data Visualization
-- Statistics and Statistical Modelling
-- Machine Learning
-- Deep Learning
+* Data Analysis and Data Visualization
+* Statistics and Statistical Modelling
+* Machine Learning
+* Deep Learning
 
 Each project will have its own dedicated folder, including the relevant code, data, and documentation.
 
@@ -21,7 +21,11 @@ My goal is to continuously expand this repository, experiment with new technique
 
 Feel free to explore my projects, follow my progress, and enjoy your time here!
 
+
+
 Kind regards,
+
+
 
 Tobi
 
